@@ -2,8 +2,8 @@
 
 **Technical Lead · XR/Metaverse Developer · Creative Technologist**  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-your--profile-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/YOUR-PROFILE-HERE)
-[![Email](https://img.shields.io/badge/Email-contact-EA4335?style=flat&logo=gmail)](mailto:YOUR-EMAIL-HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-your--profile-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/wip-futuroperfil)
+[![Email](https://img.shields.io/badge/Email-contact-EA4335?style=flat&logo=gmail)](mailto:email1)
 [![Sinestesia.cc](https://img.shields.io/badge/Sinestesia.cc-metaverso-111111?style=flat)](https://www.sinestesia.cc/metaverso/)
 
 ---
